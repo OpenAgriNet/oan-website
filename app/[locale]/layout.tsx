@@ -27,7 +27,16 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     metadataBase: new URL(siteUrl),
     title: t('title'),
     description: t('description'),
-    icons: { apple: '/icons/pwa/apple-touch-icon.png' },
+    icons: {
+      icon: [
+        { url: '/icons/favicon/favicon.svg', type: 'image/svg+xml' },
+        { url: '/icons/favicon/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+        { url: '/icons/favicon/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+        { url: '/icons/favicon/favicon-48x48.png', sizes: '48x48', type: 'image/png' },
+        { url: '/icons/favicon/favicon-192x192.png', sizes: '192x192', type: 'image/png' },
+      ],
+      apple: [{ url: '/icons/favicon/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+    },
     appleWebApp: { capable: true, title: t('siteName'), statusBarStyle: 'default' },
   };
 }
