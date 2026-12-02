@@ -1,5 +1,5 @@
 ---
-title: "Charting a new pathway with OAN: A global blueprint for Digital-Agriculture interventions"
+title: "Charting a new pathway with OAN: A global blueprint for Digital-Agriculture"
 date: 2024-09-14
 # Position in the shared sheet (most recent first); breaks ties between blogs with the same date
 order: 10

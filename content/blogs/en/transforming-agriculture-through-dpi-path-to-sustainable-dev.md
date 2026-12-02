@@ -1,5 +1,5 @@
 ---
-title: "Transforming Agriculture through Digital Public Infrastructure: A Path to Sustainable Development through High-Trust at Low-Cost"
+title: "Transforming Agriculture through Digital Public Infrastructure"
 date: 2024-09-14
 # Position in the shared sheet (most recent first); breaks ties between blogs with the same date
 order: 5

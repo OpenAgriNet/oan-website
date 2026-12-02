@@ -1,5 +1,5 @@
 ---
-title: "Introducing Xylo: a platform to accelerate climate and biodiversity action equitably"
+title: "Xylo: A platform to accelerate climate and biodiversity action"
 date: 2024-09-14
 # Position in the shared sheet (most recent first); breaks ties between blogs with the same date
 order: 7

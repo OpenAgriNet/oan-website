@@ -1,5 +1,5 @@
 ---
-title: "Journey of MahaVISTAAR"
+title: "Journey of MahaVISTAAR: Maharashtra’s Agri-DPI initiative"
 date: 2025-05-21
 # Position in the shared sheet (most recent first); breaks ties between blogs with the same date
 order: 1

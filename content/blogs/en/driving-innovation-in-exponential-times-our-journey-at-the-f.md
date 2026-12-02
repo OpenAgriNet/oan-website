@@ -1,5 +1,5 @@
 ---
-title: "Driving Innovation in Exponential Times: Our Journey at the Forefront of Regenerative Economics"
+title: "Driving Innovation in Exponential Times: Our Journey"
 date: 2024-09-14
 # Position in the shared sheet (most recent first); breaks ties between blogs with the same date
 order: 9

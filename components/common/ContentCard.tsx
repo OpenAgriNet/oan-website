@@ -1,4 +1,5 @@
 import Box from '@mui/material/Box';
+import type { SxProps, Theme } from '@mui/material/styles';
 import Typography from '@mui/material/Typography';
 import Image from 'next/image';
 import { Link } from '@/i18n/navigation';
@@ -21,13 +22,15 @@ type Props = {
   // e.g. "View Details"; shown only with an href. Addresses starting with http open in a new tab
   linkLabel: string;
   href?: string;
+  // Space kept for the title so summaries start on the same row; defaults to two lines
+  titleSx?: SxProps<Theme>;
 };
 
 const { card, tag: tagStyle } = oan.layout;
 
 // Figma card used by the Events page: image, category and date, title, summary, then a link and a tag.
 // Styled from the OAN style sheet (theme/oan.ts)
-export default function ContentCard({ image, imageAlt, category, date, dateTime, title, summary, tag, linkLabel, href }: Props) {
+export default function ContentCard({ image, imageAlt, category, date, dateTime, title, summary, tag, linkLabel, href, titleSx = { minHeight: '2.4em' } }: Props) {
   const external = href?.startsWith('http');
 
   return (
@@ -70,7 +73,7 @@ export default function ContentCard({ image, imageAlt, category, date, dateTime,
               </Typography>
             </Box>
             {/* Figma reserves two title lines and three summary lines so the rows line up across cards */}
-            <Typography variant="cardHeading" component="h3" sx={{ minHeight: '2.4em' }}>
+            <Typography variant="cardHeading" component="h3" sx={titleSx}>
               {title}
             </Typography>
           </Box>

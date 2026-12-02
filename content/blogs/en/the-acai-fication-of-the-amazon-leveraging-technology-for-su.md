@@ -1,5 +1,5 @@
 ---
-title: "The Açaí-fication of the Amazon: Leveraging Technology for Sustainable Bioeconomy in Brazil's Amazon Region"
+title: "The Açaí-fication of Amazon: Leveraging Tech for Sustainable Bioeconomy"
 date: 2024-09-14
 # Position in the shared sheet (most recent first); breaks ties between blogs with the same date
 order: 11
