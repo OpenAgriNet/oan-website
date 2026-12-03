@@ -12,7 +12,7 @@ type Props = {
 
 // Reserves title lines (1.2em each) per screen width so summaries start on the same row; narrow cards need 3-4 lines
 const titleSx: SxProps<Theme> = {
-  minHeight: '3.6em',
+  minHeight: 0,
   '@media (min-width: 600px)': { minHeight: '4.8em' },
   '@media (min-width: 900px)': { minHeight: '2.4em' },
   '@media (min-width: 1100px)': { minHeight: '3.6em' },
@@ -35,6 +35,7 @@ export default function BlogCard({ blog, categoryLabel, dateLabel, linkLabel }: 
       linkLabel={linkLabel}
       href={blogHref(blog)}
       titleSx={titleSx}
+      imageAspectRatio="377 / 196"
     />
   );
 }
